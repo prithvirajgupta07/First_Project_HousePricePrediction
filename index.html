@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bangalore House Price Prediction</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main">
+
+    <div class="heading">
+        <h1>BANGLORE HOUSE PRICE PREDICTION</h1>
+    </div>
+
+    <div class="form">
+
+        <div class="box">
+            <label>LOCATION</label>
+
+            <select id="location">
+                <option>1st block jayanagar</option>
+                <option>2nd block jayanagar</option>
+                <option>Electronic City</option>
+                <option>Whitefield</option>
+                <option>Indiranagar</option>
+            </select>
+        </div>
+
+        <div class="box">
+            <label>BHK</label>
+
+            <input
+                type="number"
+                id="bhk"
+                placeholder="Enter BHK">
+        </div>
+
+        <div class="box">
+            <label>AREA</label>
+
+            <input
+                type="number"
+                id="area"
+                placeholder="Enter Area (sqft)">
+        </div>
+
+        <div class="box">
+            <label>BATHROOMS</label>
+
+            <input
+                type="number"
+                id="bathroom"
+                placeholder="Enter Bathrooms">
+        </div>
+
+    </div>
+
+    <button onclick="estimatePrice()">
+        ESTIMATE PRICE
+    </button>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
